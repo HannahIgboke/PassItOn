@@ -1,0 +1,9 @@
+# Extra packages for the data scripts and the analysis notebook (on top of api/requirements.txt)
+numpy
+pandas
+matplotlib
+openpyxl
+nbformat
+nbclient
+ipykernel
+jupyter

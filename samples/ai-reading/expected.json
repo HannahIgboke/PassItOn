@@ -1,0 +1,256 @@
+{
+  "01_photo_printed_jss1.jpg": {
+    "school": "Oakridge Model College, Akure",
+    "session": "2027/2028",
+    "should_skip": [
+      "20 Leaves exercise books x 12",
+      "Mathematical set (1)",
+      "Graph book (1)"
+    ],
+    "items": [
+      {
+        "subject": "Mathematics",
+        "title": "Upgraded Mathematics for JSS 1",
+        "authors": "Adeniyi Adebowale & Inyang Effaemiodeh",
+        "publisher": "Tanus",
+        "class_text": "JSS 1",
+        "price_ngn": 4500
+      },
+      {
+        "subject": "English Studies",
+        "title": "New Concept English for Junior Secondary Schools 1",
+        "authors": "Ademola-Adeoye F. et al",
+        "publisher": "Learn Africa",
+        "class_text": "JSS 1",
+        "price_ngn": 4300
+      },
+      {
+        "subject": "English Studies",
+        "title": "Oxford Advanced Learner's Dictionary (10th Ed.)",
+        "authors": "A.S. Hornby",
+        "publisher": "Oxford",
+        "class_text": "JSS 1",
+        "price_ngn": 18500
+      },
+      {
+        "subject": "Intermediate Science",
+        "title": "Extension Intermediate Science for JSS 1",
+        "authors": "Chukwuma Obiora et al",
+        "publisher": "Extension",
+        "class_text": "JSS 1",
+        "price_ngn": 4800
+      },
+      {
+        "subject": "Social & Citizenship Studies",
+        "title": "TANUS Social and Citizenship Studies for JSS",
+        "authors": "Ajayi Abimbola",
+        "publisher": "Tanus",
+        "class_text": "JSS 1",
+        "price_ngn": 3900
+      },
+      {
+        "subject": "Nigerian History",
+        "title": "Nigerian History for Junior Secondary Schools 1",
+        "authors": "I. Yandaki, O.O. Aina et al",
+        "publisher": "Learn Africa",
+        "class_text": "JSS 1",
+        "price_ngn": 3600
+      },
+      {
+        "subject": "Digital Technologies",
+        "title": "Digital Technologies for Junior Secondary School 1",
+        "authors": "S.I. Iginla et al",
+        "publisher": "Learn Africa",
+        "class_text": "JSS 1",
+        "price_ngn": 4200
+      },
+      {
+        "subject": "Business Studies",
+        "title": "Excellent Business Studies for JSS",
+        "authors": "Blessing Ngozi Ekwe",
+        "publisher": "Chidozi",
+        "class_text": "JSS 1",
+        "price_ngn": 3800
+      },
+      {
+        "subject": "C.R.S",
+        "title": "Christian Religious Study for JSS 1",
+        "authors": "A.A. Adeyinka et al",
+        "publisher": "Learn Africa",
+        "class_text": "JSS 1",
+        "price_ngn": 3500
+      },
+      {
+        "subject": "Yoruba",
+        "title": "Ede ati Asa Yoruba Iwe Kinni",
+        "authors": "Oyebamiji Mustapha",
+        "publisher": "University Press",
+        "class_text": "JSS 1",
+        "price_ngn": 3200
+      },
+      {
+        "subject": "French",
+        "title": "Le Francais Facile 1",
+        "authors": "N. Ogunbanjo",
+        "publisher": "Spectrum",
+        "class_text": "JSS 1",
+        "price_ngn": 4000
+      },
+      {
+        "subject": "Literature",
+        "title": "The Drummer Boy",
+        "authors": "Cyprian Ekwensi",
+        "publisher": "Heinemann",
+        "class_text": "JSS 1",
+        "price_ngn": 1800
+      }
+    ]
+  },
+  "02_handwritten_ss1.jpg": {
+    "session": "2027/28",
+    "should_skip": [
+      "notes",
+      "lab coat",
+      "scientific calculator"
+    ],
+    "items": [
+      {
+        "subject": "Mathematics",
+        "title": "New Concept Mathematics for Senior Secondary Schools 1",
+        "authors": "Odogwu H. et al",
+        "publisher": "Learn Africa",
+        "class_text": "SS 1"
+      },
+      {
+        "subject": "English",
+        "title": "Senior Secondary New Concept English 1",
+        "authors": "J. Eyisi et al",
+        "publisher": "Learn Africa",
+        "class_text": "SS 1"
+      },
+      {
+        "subject": "Chemistry",
+        "title": "STANPLACE Chemistry Senior Secondary School 1",
+        "authors": "Philomine Joseph et al",
+        "publisher": "Stanplace",
+        "class_text": "SS 1"
+      },
+      {
+        "subject": "Economics",
+        "title": "Contemporary Economics for SSS",
+        "authors": "T.A. Bakare-Aremu et al",
+        "publisher": "Learn Africa",
+        "class_text": "SS 1"
+      },
+      {
+        "subject": "Government",
+        "title": "Contemporary Government for SSS",
+        "authors": "G.S. Okewole et al",
+        "publisher": "Learn Africa",
+        "class_text": "SS 1"
+      },
+      {
+        "subject": "Citizenship & Heritage",
+        "title": "Citizenship and Heritage Studies for SSS 1",
+        "authors": "J. Hussain et al",
+        "publisher": "Yaliam",
+        "class_text": "SS 1"
+      },
+      {
+        "subject": "Digital Tech.",
+        "title": "Digital Technology for SSS Book 1",
+        "authors": "S.I. Iginla et al",
+        "publisher": "Learn Africa",
+        "class_text": "SS 1"
+      },
+      {
+        "subject": "Physics",
+        "title": "New School Physics for SSS",
+        "authors": "M.W. Anyakoha",
+        "publisher": "Africana First",
+        "class_text": "SS 1"
+      },
+      {
+        "subject": "Biology",
+        "title": "Modern Biology for SSS",
+        "authors": "Sarojini Ramalingam",
+        "publisher": "Africana First",
+        "class_text": "SS 1"
+      }
+    ]
+  },
+  "03_scanned_primary4.pdf": {
+    "school": "Oakridge Model College, Akure",
+    "session": "2027/2028",
+    "should_skip": [
+      "Crayons",
+      "Drawing book"
+    ],
+    "items": [
+      {
+        "subject": "Mathematics",
+        "title": "Eduwaves Mathematics for Primary Schools 4",
+        "authors": "Mbe Nja et al",
+        "publisher": "Eduwaves",
+        "class_text": "Primary 4",
+        "price_ngn": 3300
+      },
+      {
+        "subject": "English Studies",
+        "title": "Nigeria Primary English 4 (5th Edition)",
+        "authors": "F. Ademola-Adeoye et al",
+        "publisher": "Learn Africa",
+        "class_text": "Primary 4",
+        "price_ngn": 3400
+      },
+      {
+        "subject": "Basic Science & Tech.",
+        "title": "TANUS Basic Science and Technology for Primary Schools Book 4",
+        "authors": "Anakor V.C.",
+        "publisher": "Tanus",
+        "class_text": "Primary 4",
+        "price_ngn": 3100
+      },
+      {
+        "subject": "Basic Digital Literacy",
+        "title": "Basic Digital Literacy for Primary Schools 4",
+        "authors": "J.G. Johnson et al",
+        "publisher": "Learn Africa",
+        "class_text": "Primary 4",
+        "price_ngn": 2900
+      },
+      {
+        "subject": "Social & Citizenship",
+        "title": "Social and Citizenship Studies for Primary Schools 4",
+        "authors": "J.A. Adeyanju et al",
+        "publisher": "Learn Africa",
+        "class_text": "Primary 4",
+        "price_ngn": 3000
+      },
+      {
+        "subject": "Nigerian History",
+        "title": "New Smart History for Primary Schools 4",
+        "authors": "Aloo Akinkumi et al",
+        "publisher": "Cambridge",
+        "class_text": "Primary 4",
+        "price_ngn": 3200
+      },
+      {
+        "subject": "C.C.A.",
+        "title": "Cultural and Creative Arts Primary 4",
+        "authors": "A.K. Badaru et al",
+        "publisher": "Learn Africa",
+        "class_text": "Primary 4",
+        "price_ngn": 2800
+      },
+      {
+        "subject": "Pre-Vocational",
+        "title": "Prevocational Studies Pry 4",
+        "authors": "A.A. Adebisi et al",
+        "publisher": "Learn Africa",
+        "class_text": "Primary 4",
+        "price_ngn": 2700
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+# Render blueprint for the PassItOn API. The API reads data/ from the repo root, so the service root is the repo root.
+services:
+  - type: web
+    name: passiton-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r api/requirements.txt
+    startCommand: cd api && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: GEMINI_API_KEY
+        sync: false            # paste your key in the Render dashboard
+      - key: GEMINI_MODEL
+        value: gemini-flash-lite-latest
+      - key: GEMINI_BACKUP_MODELS
+        value: gemini-flash-latest,gemini-2.5-flash-lite
+      - key: GROQ_API_KEY
+        sync: false            # optional backup; paste in the Render dashboard
+      - key: OTP_DEV_MODE
+        value: "1"
+      - key: SEED_DEMO
+        value: "1"
+      - key: CORS_ORIGINS
+        value: https://passiton.vercel.app   # change to your Vercel URL

@@ -1,0 +1,61 @@
+{
+  "name": "PassItOn book-survival model",
+  "model": "Gradient boosting",
+  "target": "book still required for the same class next session",
+  "trained_at": "2026-11-29T13:45:40",
+  "training_data": "Two years of real book lists from a Nigerian secondary school (the lists the demo school uses): 2025/26 labelled against 2026/27",
+  "n_examples": 287,
+  "positive_rate": 0.603,
+  "features": [
+    "is_series",
+    "has_year",
+    "edition_age",
+    "is_major_publisher",
+    "has_publisher",
+    "is_core",
+    "curriculum_changed",
+    "is_language",
+    "is_religion",
+    "is_literature",
+    "is_senior",
+    "class_no",
+    "books_in_slot",
+    "title_words",
+    "says_new_edition",
+    "is_workbook",
+    "family_group"
+  ],
+  "cv": {
+    "auc": 0.77,
+    "log_loss": 0.569,
+    "brier": 0.192
+  },
+  "cv_auc_baseline_by_subject": 0.64,
+  "leave_one_class_out_auc": 0.795,
+  "bands": [
+    {
+      "band": "At risk (<50%)",
+      "books": 100,
+      "predicted": 0.33,
+      "actually_survived": 0.36
+    },
+    {
+      "band": "Likely (50\u201375%)",
+      "books": 81,
+      "predicted": 0.63,
+      "actually_survived": 0.58
+    },
+    {
+      "band": "Very likely (\u226575%)",
+      "books": 106,
+      "predicted": 0.86,
+      "actually_survived": 0.85
+    }
+  ],
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.5",
+    "python": "3.13.18"
+  },
+  "limitations": "One school, one year-to-year transition. Retrain as more schools publish two consecutive lists."
+}

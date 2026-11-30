@@ -1,0 +1,9 @@
+{
+  "books_per_pupil": 16.0,
+  "share_still_on_list": 0.603,
+  "median_new_price": 4100,
+  "resale_share": 0.5,
+  "kg_paper_per_book": 0.45,
+  "kg_co2e_per_book": 2.71,
+  "source": "Measured from two years of real book lists of a Nigerian secondary school (2025/26 and 2026/27), the lists the demo school uses."
+}

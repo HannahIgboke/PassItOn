@@ -1,0 +1,61 @@
+class_level,subject,title,auto_label,best_match,score,human,note
+SS3,Igbo Language For Ss Classes,Omenala nu Ewumewu ndi Igbo,True,Omenala nu Ewumewu ndi Igbo,100,correct,
+SS2,Hausa Language,Literature,True,Literature,100,not_a_book,"Heading or stationery, not a textbook"
+JSS3,Basic Technology,Nelson Basic Technology for Junior Sec. School Book 3 (JS3),True,Nelson Basic Technology for Junior Sec. School Book 3 (JS3),100,correct,
+SS3,French,French essay & composition guide SS1-3,True,French essay & composition guide SS1-3,100,correct,
+JSS1,English Language,English At a Sitting,True,English At a Sitting,100,correct,
+SS2,Visual Arts,Tracing Paper (A4/A3 SIZE),True,Tracing Paper (A4/A3 SIZE),100,not_a_book,"Heading or stationery, not a textbook"
+SS2,Visual Arts,Sets of calligraphy pens/Schneider pen,True,Sets of calligraphy pens/Schneider pen,100,not_a_book,"Heading or stationery, not a textbook"
+SS3,Agricultural Science,Essential Agricultural Science for Senior Secondary Schools,True,Essential Agricultural Science for Senior Secondary Schools,100,correct,
+SS3,English Language,English At a Sitting,True,English At a Sitting,100,correct,
+JSS3,Visual Arts,CCA DATA BANK,True,CCA DATA BANK,100,correct,
+JSS3,Yoruba Language,Litereso atI Asa Yoruba JS3,True,Litereso atI Asa Yoruba,100,correct,
+SS2,Literature In English,So the Path does not Die,True,So the Path does not Die,100,correct,
+SS1,English Language,English At a Sitting,True,English At a Sitting,100,correct,
+SS3,Igbo Language For Ss Classes,Utara nti,True,Utara nti,100,correct,
+SS3,Geography,Senior Secondary Geography,True,Senior Secondary Geography,100,correct,
+SS2,English Language,Spectrum High Standard English for Senior Secondary Schools SS2 & SS3,True,Spectrum High Standard English for Senior Secondary Schools 3,100,correct,
+SS1,Physics,Today’s Physics for Senior Secondary Schools and Colleges (Main Text),True,Today’s Physics for Senior Secondary Schools and Colleges (Main Text),100,correct,
+JSS1,Islamic Religious Knowledge,Islamic Studies for Junior Secondary Schools Books 1 - 3 SUPPLEMENTARY Islamic Religious Studies for Junior Secondary School Book 1 - 3,True,Islamic Studies for Junior Secondary Schools Books 1 - 3 SUPPLEMENTARY Islamic Religious Studies for Junior Secondary School Book 1 – 3,100,correct,
+SS2,Marketing,Basic Concept of Marketing for Senior Secondary Schools,True,Basic Concept of Marketing for Senior Secondary Schools,100,correct,
+SS2,Physics,Excellent Physics Laboratory Workbook for Senior Secondary Schools (Compulsory),True,Excellent Physics Laboratory Workbook for Senior Secondary Schools (Compulsory),100,correct,
+SS1,Mathematics,New General Mathematics 1 – 3,True,New General Mathematics 1 – 3,100,correct,
+JSS1,Yoruba Language,Litereso ati Asa Yoruba,True,Litereso atI Asa Yoruba,100,correct,
+JSS1,Igbo Language,Igbo Maka Junio Sekondiri ( Opa Bezik ) 3,True,Igbo Maka Junio Sekondiri (Opa Bezik) 1,100,correct,Same Igbo series still on the list (book number comes from the 1-3 range)
+SS3,Visual Arts,Tracing Paper (A4/A3 SIZE),True,Tracing Paper (A4/A3 SIZE),100,not_a_book,"Heading or stationery, not a textbook"
+SS3,Visual Arts,Integrated Visual Arts for Secondary Schools,True,Integrated Visual Arts for Secondary Schools,100,correct,
+SS2,Hausa Language,Hausa Customs,True,Hausa Customs,100,correct,
+SS2,Chemistry,Understanding Chemistry for Schools and Colleges (Main Texts),True,Understanding Chemistry for Schools and Colleges (Main Texts),100,correct,
+SS2,French,French essay & composition guide SS1-3,True,French essay & composition guide SS1-3,100,correct,
+SS2,Technical Drawing,Basic Technical Construction Methods,True,Basic Technical Construction Methods,100,correct,
+JSS1,Literature In English Language,Teachers’ Kingdom,True,Teachers Kingdom,100,correct,
+SS2,English Language,The Breadwinner Stands Alone,False,Ink Rot ring or stadler,12,correct,
+SS3,Computer Studies,Evans Computer Science for Senior Secondary Schools Book 3,False,Essential Agricultural Science for Senior Secondary Schools,35,correct,
+SS1,Christian Religious Knowledge,Christian Religious Knowledge for Senior Secondary Schools,False,Simple Approach to Christian Religious Knowledge,54,correct,
+SS2,French,On y va ! Methode de Francais C’est ici,False,C'est ici 4 for SS1-3,14,wrong,The 'C'est ici' French series is still used; the 2025/26 line combined two titles
+SS2,Biology,Progress in Biology,False,Extensive Biology for Senior Secondary Schools and Colleges,30,correct,
+SS2,Food S And Nutrition,Olusanya & Co. Foods and Nutrition,False,Basic Technical Construction Methods,9,correct,
+JSS1,Literature In English Language,The Remuneration (Revised Edition 2025),False,Cheerman,38,correct,
+SS3,English Language,Daily Mastery of Mathematics and English,False,New General Mathematics 1 – 3,20,correct,
+SS3,Animal Husbandry,Senior Secondary Schools & Colleges,False,OMALINZE,28,not_a_book,Fragment of a title split across cells
+SS3,Biology,Certificate Practical Biology for Senior Secondary Schools,False,Certificate Art for Junior and Senior Secondary Schools,35,correct,
+SS3,English Language,New Concept English for Senior Secondary Schools,False,Basic Concept of Marketing for Senior Secondary Schools,57,correct,
+SS1,Written Literature,Poetry : Oro Enu Akewi,False,Poetry: Ojulowo Oriki Ifa,21,correct,
+JSS2,Yoruba Language,Litereso Texts,False,JS 1 & 2 Yoruba(2025-2029) Literature Texts,39,correct,
+JSS2,Literature In English Language,Somayina : The Little Smart Orphan,False,Understanding English Grammar (for Junior Schools),6,correct,
+SS2,Animal Husbandry,Integrated Animal Husbandry for Schools and Colleges,False,Integrated Animal Husbandry for Senior Secondary Schools,75,wrong,"Same book, subtitle reworded ('Schools and Colleges' -> 'Senior Secondary Schools')"
+JSS1,Home Economics,Evans Home Economics for JS1 - 2019 Edition,False,Teachers Kingdom,12,correct,
+SS2,French,A concise Course in French,False,(c) French/Flexible Curve,28,correct,
+SS2,Biology,Certificate Practical Biology for Senior Secondary Schools,False,Extensive Biology for Senior Secondary Schools and Colleges,24,correct,
+JSS1,Yoruba Language,a. Sisi Oloja,False,Omo Olomo,18,correct,
+JSS1,Yoruba Language,e. Ijinle Arofo Yoruba Meedogbon,False,Litereso atI Asa Yoruba,12,correct,
+SS1,Written Literature,Prose : Moremi Ajasoro Drama : Nitori Owo,False,Prose: Eegun Alare Drama: Akojopo Alo Ijapa Apa Keji,13,correct,
+JSS2,Yoruba Language,e. Ijinle Arofo Yoruba Meedogbon,False,Litereso atI Asa Yoruba,12,correct,
+JSS2,Literature In English Language,Stigma,False,Supplementary,20,correct,
+JSS1,Yoruba Language,d. Olu Omo,False,Omo Olomo,55,correct,
+JSS2,Agricultural Science,New Evans Agricultural Science for Junior Secondary Schools; Book 1 (JS2),False,Pre-Vocational Studies (Agricultural) for Junior Secondary Schools; (Agricultural Science) Book 2 (JS2),23,correct,
+JSS1,History,Basic History for Junior Secondary Schools Book 1 (Textbook and workbook),False,Basic Concept of History for Junior Secondary Schools Book 1 (Textbook and workbook),74,unsure,'Basic History' vs 'Basic Concept of History' Book 1: may be the same book retitled
+SS3,Civic Education,FAMAN Civic Education for Senior Secondary Schools (Revised Edition),False,Faman Civic Education Civic Studies for Senior Secondary School,66,unsure,FAMAN Civic Education replaced by a revised 'Civic Studies' edition: arguably a new book
+SS1,Ss1,WAEC and JAMB Series,False,The WAEC Series CRS,47,not_a_book,"Exam past-question series, not a class textbook"
+SS3,Written Literature,Poetry : Oro Enu Akewi,False,Poetry: Ojulowo Oriki Ifa,21,correct,
+JSS2,Yoruba Language,d. Olu Omo,False,Omo Olomo,55,correct,

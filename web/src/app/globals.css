@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+/* PassItOn: warm, photographic, editorial.
+   Real families and schools carry the colour; the interface stays white, quiet and confident.
+   One typeface (Archivo) used at strong contrasts of weight and size. Deep school green for actions,
+   ochre (dust and sun of a school compound in the dry season) as the warm accent.
+   Token names (wine, gold, board…) are kept from earlier versions so components don't change; values are new. */
+:root {
+  color-scheme: light;
+  --wall: #ffffff;         /* page */
+  --paper: #ffffff;
+  --sand: #f6f1e8;         /* warm section background */
+  --sand-2: #efe6d6;
+  --board: #183d2e;        /* deep green panels */
+  --board-2: #1e4d3a;
+  --chalk: #f4f8f5;
+  --wine: #1e4d3a;         /* primary: school green */
+  --wine-dark: #143628;
+  --wine-tint: #e7f0ea;
+  --gold: #b5761a;         /* ochre accent */
+  --gold-ink: #8f5c12;
+  --gold-tint: #f8eedd;
+  --ink: #16241d;
+  --ink-soft: #4a5a52;
+  --biro: #1e4d3a;
+  --leaf: #2f7d55;
+  --leaf-tint: #e4f2ea;
+  --line: #e4e8e5;
+  --alert: #b3412e;
+  --alert-tint: #fbebe7;
+}
+
+@theme inline {
+  --color-wall: var(--wall);
+  --color-paper: var(--paper);
+  --color-sand: var(--sand);
+  --color-sand-2: var(--sand-2);
+  --color-board: var(--board);
+  --color-board-2: var(--board-2);
+  --color-chalk: var(--chalk);
+  --color-wine: var(--wine);
+  --color-wine-dark: var(--wine-dark);
+  --color-wine-tint: var(--wine-tint);
+  --color-gold: var(--gold);
+  --color-gold-tint: var(--gold-tint);
+  --color-gold-ink: var(--gold-ink);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-biro: var(--biro);
+  --color-leaf: var(--leaf);
+  --color-leaf-tint: var(--leaf-tint);
+  --color-line: var(--line);
+  --color-alert: var(--alert);
+  --color-alert-tint: var(--alert-tint);
+  --font-sans: "Archivo Variable", "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-sign: "Archivo Variable", "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-chalk: "Archivo Variable", "Archivo", ui-sans-serif, system-ui, sans-serif;
+}
+
+html { -webkit-tap-highlight-color: transparent; }
+body {
+  background: var(--wall);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+}
+
+/* Display type: heavy, slightly tight. */
+.font-sign { font-family: var(--font-sign); font-weight: 800; letter-spacing: -0.02em; }
+/* Small warm "kicker" text: ochre, medium weight (was hand-written chalk). */
+.font-chalk { font-family: var(--font-chalk); font-weight: 600; color: var(--gold-ink); letter-spacing: 0; }
+
+/* Former patterned surfaces now just warm sand. */
+.gingham, .gingham-blue { background: var(--sand); }
+
+/* Deep green panel. */
+.chalkboard { background: var(--board); color: var(--chalk); }
+
+/* Buttons: confident pills. */
+.stitch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border-radius: 999px;
+  padding: 0.85rem 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  background: var(--wine);
+  color: #fff;
+  transition: background 0.15s ease, transform 0.08s ease;
+}
+.stitch:hover { background: var(--wine-dark); }
+.stitch:active { transform: scale(0.98); }
+.stitch:disabled { opacity: 0.45; pointer-events: none; }
+.stitch-light { background: #fff; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.stitch-light:hover { background: var(--sand); }
+.stitch-gold { background: var(--gold); color: #fff; }
+.stitch-gold:hover { background: var(--gold-ink); }
+.stitch-board { background: #fff; color: var(--board); }
+.stitch-board:hover { background: var(--sand); }
+
+.biro-link { color: var(--wine); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; font-weight: 700; }
+
+.ruled { background: none; }
+
+/* Cards. */
+.notice {
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: 0 18px 40px -30px rgb(22 36 29 / 0.45);
+}
+
+/* Photo with a gentle bottom shade for captions. */
+.photo-shade { background: linear-gradient(180deg, rgb(0 0 0 / 0) 35%, rgb(0 0 0 / 0.62)); }
+
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 8px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: calc(var(--i, 0) * 60ms); }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .swing { animation: none; }
+}
